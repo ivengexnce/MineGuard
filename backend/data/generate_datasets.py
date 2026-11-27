@@ -5,8 +5,11 @@ import os
 
 random.seed(42)
 
+DATA_DIR = os.path.dirname(os.path.abspath(__file__))
+
+
 def generate_training_data():
-    os.makedirs(r"c:\Users\Aasawari Bodke\Sih\backend\data", exist_ok=True)
+    os.makedirs(DATA_DIR, exist_ok=True)
     
     # 1. DGMS Inspection & Section Risk Training Dataset
     # Features:
@@ -79,7 +82,7 @@ def generate_training_data():
             ch4, co, vent, workers, eq_faults, risk
         ])
         
-    train_path = r"c:\Users\Aasawari Bodke\Sih\backend\data\dgms_inspection_training.csv"
+    train_path = os.path.join(DATA_DIR, "dgms_inspection_training.csv")
     with open(train_path, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(headers)
@@ -149,7 +152,7 @@ def generate_training_data():
         
         telemetry_rows.append([ts, sec, ch4, co, co2, air, temp, hum, dust, is_anom, msg])
         
-    tel_path = r"c:\Users\Aasawari Bodke\Sih\backend\data\sensor_telemetry_historical.csv"
+    tel_path = os.path.join(DATA_DIR, "sensor_telemetry_historical.csv")
     with open(tel_path, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(tel_headers)
@@ -207,7 +210,7 @@ def generate_training_data():
         }
     ]
     
-    circ_path = r"c:\Users\Aasawari Bodke\Sih\backend\data\dgms_circulars_sample.json"
+    circ_path = os.path.join(DATA_DIR, "dgms_circulars_sample.json")
     with open(circ_path, "w", encoding="utf-8") as f:
         json.dump(circulars, f, indent=2)
     print(f"Generated sample statutory documents in {circ_path}")

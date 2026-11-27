@@ -13,7 +13,8 @@ random.seed(42)
 np.random.seed(42)
 
 def generate_balanced_enhanced_datasets():
-    data_dir = r"c:\Users\Aasawari Bodke\Sih\backend\data"
+    backend_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    data_dir = os.path.join(backend_dir, "data")
     os.makedirs(data_dir, exist_ok=True)
     
     rows = []
@@ -89,7 +90,8 @@ def generate_balanced_enhanced_datasets():
     return train_path
 
 def train_super_accurate_models(train_path):
-    models_dir = r"c:\Users\Aasawari Bodke\Sih\backend\ml\models"
+    ml_dir = os.path.dirname(os.path.abspath(__file__))
+    models_dir = os.path.join(ml_dir, "models")
     os.makedirs(models_dir, exist_ok=True)
     
     df = pd.read_csv(train_path)

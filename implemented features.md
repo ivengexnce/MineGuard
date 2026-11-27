@@ -70,7 +70,7 @@ Three dedicated operational views tailored for specific organisational personas:
 ---
 
 ### 3. Interactive GIS Coalfield Satellite Mapping
-- Mounted at [`/mine-manager/gis-map`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/gis-map/page.tsx) and [`/corporate-admin/gis-map`](file:///c:/Users/Aasawari%20Bodke/Sih/app/corporate-admin/gis-map/page.tsx).
+- Mounted at [`/mine-manager/gis-map`](./app/mine-manager/gis-map/page.tsx) and [`/corporate-admin/gis-map`](./app/corporate-admin/gis-map/page.tsx).
 - **Cartographic Coverage**: Coordinates of major Indian coalfields:
   - Jharia Coalfield (BCCL, Jharkhand)
   - Korba Coalfield (SECL, Chhattisgarh)
@@ -85,7 +85,7 @@ Three dedicated operational views tailored for specific organisational personas:
 ---
 
 ### 4. Statutory OCR & Circular Digitizer Studio
-- Mounted at [`/mine-manager/ocr-digitizer`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/ocr-digitizer/page.tsx).
+- Mounted at [`/mine-manager/ocr-digitizer`](./app/mine-manager/ocr-digitizer/page.tsx).
 - **Physical Document Ingestion**: Converts physical DGMS and MoEFCC circulars into structured machine-readable records.
 - **NLP Metadata Extraction**: Automatically parses Circular Number, Issuing Authority, Statutory Mandate, Action Items, Risk Severity, and Remediation Deadlines.
 - **CAPA Integration**: Features a **"Deploy Extracted Actions to CAPA Queue"** button to automatically instantiate compliant remediation tasks for field engineers.
@@ -125,37 +125,37 @@ Three dedicated operational views tailored for specific organisational personas:
 ### Quick Reference File Index
 
 #### Machine Learning & Backend:
-- [`backend/ml/train_enhanced.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/train_enhanced.py) — 97.67% accuracy ensemble trainer (Gradient Boosting + Random Forest)
-- [`backend/ml/risk_predictor.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/risk_predictor.py) — Real-time inference engine with Graham's ratio & gas dispersion metrics
-- [`backend/ml/risk_analyzer.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/risk_analyzer.py) — Deep multi-factor risk diagnostics & 72h incident forecast
-- [`backend/ml/anomaly_detector.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/anomaly_detector.py) — Isolation Forest multi-gas sensor anomaly detector
-- [`backend/ml/ocr_scanner.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/ocr_scanner.py) — NLP circular digitizer & statutory metadata parser
-- [`backend/main.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/main.py) — FastAPI REST backend server with 18+ statutory endpoints
+- [`backend/ml/train_enhanced.py`](./backend/ml/train_enhanced.py) — 97.67% accuracy ensemble trainer (Gradient Boosting + Random Forest)
+- [`backend/ml/risk_predictor.py`](./backend/ml/risk_predictor.py) — Real-time inference engine with Graham's ratio & gas dispersion metrics
+- [`backend/ml/risk_analyzer.py`](./backend/ml/risk_analyzer.py) — Deep multi-factor risk diagnostics & 72h incident forecast
+- [`backend/ml/anomaly_detector.py`](./backend/ml/anomaly_detector.py) — Isolation Forest multi-gas sensor anomaly detector
+- [`backend/ml/ocr_scanner.py`](./backend/ml/ocr_scanner.py) — NLP circular digitizer & statutory metadata parser
+- [`backend/main.py`](./backend/main.py) — FastAPI REST backend server with 18+ statutory endpoints
 
 #### Datasets & Data Engineering:
-- [`backend/data/cil_mines.csv`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/data/cil_mines.csv) — Authentic CIL subsidiary colliery registry (SECL, BCCL, NCL, MCL, etc.)
-- [`backend/data/dgms_enhanced_training.csv`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/data/dgms_enhanced_training.csv) — 3,000 synthesized DGMS compliance training rows
-- [`backend/data/sensor_telemetry_historical.csv`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/data/sensor_telemetry_historical.csv) — 2,500 continuous multi-gas ETMS telemetry rows
-- [`backend/data/dgms_circulars_sample.json`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/data/dgms_circulars_sample.json) — Real DGMS safety circulars & statutory mandates
+- [`backend/data/cil_mines.csv`](./backend/data/cil_mines.csv) — Authentic CIL subsidiary colliery registry (SECL, BCCL, NCL, MCL, etc.)
+- [`backend/data/dgms_enhanced_training.csv`](./backend/data/dgms_enhanced_training.csv) — 3,000 synthesized DGMS compliance training rows
+- [`backend/data/sensor_telemetry_historical.csv`](./backend/data/sensor_telemetry_historical.csv) — 2,500 continuous multi-gas ETMS telemetry rows
+- [`backend/data/dgms_circulars_sample.json`](./backend/data/dgms_circulars_sample.json) — Real DGMS safety circulars & statutory mandates
 
 #### Frontend Pages & Dashboards:
-- [`app/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/page.tsx) — Landing portal with Sign In / Sign Up toggle & colliery allocation
-- [`app/login/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/login/page.tsx) — High-security terminal login & officer registration with geological cross-section
-- [`app/mine-manager/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/page.tsx) — Colliery Command Center & AI Predictive Risk Intelligence
-- [`app/mine-manager/ai-analytics/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/ai-analytics/page.tsx) — AI Risk Studio, Scenario Presets & Feature Importance
-- [`app/mine-manager/mines/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/mines/page.tsx) — Working sections surveillance with AI risk triggers on 12 cards
-- [`app/corporate-admin/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/corporate-admin/page.tsx) — Executive CIL Headquarters surveillance & pan-India compliance
-- [`app/inspector/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/inspector/page.tsx) — Safety inspector command dashboard & pre-shift AI risk check
-- [`app/mine-manager/gis-map/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/gis-map/page.tsx) — Colliery GIS satellite & geological coal seam mapping
-- [`app/mine-manager/ocr-digitizer/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/ocr-digitizer/page.tsx) — Physical document OCR scanner & CAPA task generator
+- [`app/page.tsx`](./app/page.tsx) — Landing portal with Sign In / Sign Up toggle & colliery allocation
+- [`app/login/page.tsx`](./app/login/page.tsx) — High-security terminal login & officer registration with geological cross-section
+- [`app/mine-manager/page.tsx`](./app/mine-manager/page.tsx) — Colliery Command Center & AI Predictive Risk Intelligence
+- [`app/mine-manager/ai-analytics/page.tsx`](./app/mine-manager/ai-analytics/page.tsx) — AI Risk Studio, Scenario Presets & Feature Importance
+- [`app/mine-manager/mines/page.tsx`](./app/mine-manager/mines/page.tsx) — Working sections surveillance with AI risk triggers on 12 cards
+- [`app/corporate-admin/page.tsx`](./app/corporate-admin/page.tsx) — Executive CIL Headquarters surveillance & pan-India compliance
+- [`app/inspector/page.tsx`](./app/inspector/page.tsx) — Safety inspector command dashboard & pre-shift AI risk check
+- [`app/mine-manager/gis-map/page.tsx`](./app/mine-manager/gis-map/page.tsx) — Colliery GIS satellite & geological coal seam mapping
+- [`app/mine-manager/ocr-digitizer/page.tsx`](./app/mine-manager/ocr-digitizer/page.tsx) — Physical document OCR scanner & CAPA task generator
 
 #### Shared Components & Client Libraries:
-- [`app/components/AiRiskModal.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/components/AiRiskModal.tsx) — Reusable AI Risk Diagnostic Modal with XAI & CAPA dispatch
-- [`app/components/GisMineMap.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/components/GisMineMap.tsx) — Real Leaflet GIS Map Engine with ESRI Satellite Imagery, 18 real CIL collieries at exact WGS-84 coordinates, coal basin polygons, live gas telemetry & AI risk diagnostics
-- [`lib/storage.ts`](file:///c:/Users/Aasawari%20Bodke/Sih/lib/storage.ts) — Unified Storage Architecture (Production Firebase Cloud Storage & Firestore with zero-latency LocalStorage Demo Fallback)
-- [`lib/firebase.ts`](file:///c:/Users/Aasawari%20Bodke/Sih/lib/firebase.ts) — Firebase Client SDK Configuration & Environment Engine Detector
-- [`lib/api.ts`](file:///c:/Users/Aasawari%20Bodke/Sih/lib/api.ts) — Universal client library with live FastAPI sync & offline fallback
-- [`app/globals.css`](file:///c:/Users/Aasawari%20Bodke/Sih/app/globals.css) — Modern glassmorphism, glow keyframes & design system tokens
+- [`app/components/AiRiskModal.tsx`](./app/components/AiRiskModal.tsx) — Reusable AI Risk Diagnostic Modal with XAI & CAPA dispatch
+- [`app/components/GisMineMap.tsx`](./app/components/GisMineMap.tsx) — Real Leaflet GIS Map Engine with ESRI Satellite Imagery, 18 real CIL collieries at exact WGS-84 coordinates, coal basin polygons, live gas telemetry & AI risk diagnostics
+- [`lib/storage.ts`](./lib/storage.ts) — Unified Storage Architecture (Production Firebase Cloud Storage & Firestore with zero-latency LocalStorage Demo Fallback)
+- [`lib/firebase.ts`](./lib/firebase.ts) — Firebase Client SDK Configuration & Environment Engine Detector
+- [`lib/api.ts`](./lib/api.ts) — Universal client library with live FastAPI sync & offline fallback
+- [`app/globals.css`](./app/globals.css) — Modern glassmorphism, glow keyframes & design system tokens
 
 ---
 
@@ -163,28 +163,28 @@ Three dedicated operational views tailored for specific organisational personas:
 
 ### A. Machine Learning & Backend Files
 
-#### 1. [`backend/ml/train_enhanced.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/train_enhanced.py)
+#### 1. [`backend/ml/train_enhanced.py`](./backend/ml/train_enhanced.py)
 - **Purpose**: Generates 3,000 balanced CIL dataset records and trains the Soft-Voting Ensemble Classifier.
 - **Key Algorithms**: `GradientBoostingClassifier` + `RandomForestClassifier` with soft voting.
 - **Output Artifacts**: `backend/ml/models/risk_classifier.joblib` (97.67% accuracy) and `model_metrics.json`.
 
-#### 2. [`backend/ml/risk_predictor.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/risk_predictor.py)
+#### 2. [`backend/ml/risk_predictor.py`](./backend/ml/risk_predictor.py)
 - **Purpose**: Production inference engine calculating risk classifications (`High`, `Medium`, `Low`), confidence scores, and root-cause explanations.
 - **Key Functions**: `predict_colliery_risk(...)`. Computes Graham's ratio, gas dispersion index, and inspection risk factor dynamically.
 
-#### 3. [`backend/ml/risk_analyzer.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/risk_analyzer.py)
+#### 3. [`backend/ml/risk_analyzer.py`](./backend/ml/risk_analyzer.py)
 - **Purpose**: Multi-criteria deep diagnostic engine calculating 72-hour failure probabilities, sub-indices (Gas, Ventilation, Strata, Human Exposure), and CMR 2017 DGMS action mandates.
 - **Key Functions**: `perform_deep_risk_analysis(...)`.
 
-#### 4. [`backend/ml/anomaly_detector.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/anomaly_detector.py)
+#### 4. [`backend/ml/anomaly_detector.py`](./backend/ml/anomaly_detector.py)
 - **Purpose**: Telemetry anomaly inference using Scikit-Learn's `IsolationForest` combined with statutory DGMS limits.
 - **Key Functions**: `detect_telemetry_anomaly(...)`.
 
-#### 5. [`backend/ml/ocr_scanner.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/ml/ocr_scanner.py)
+#### 5. [`backend/ml/ocr_scanner.py`](./backend/ml/ocr_scanner.py)
 - **Purpose**: NLP pattern extractor converting unstructured DGMS technical circular text into structured CAPA directives.
 - **Key Functions**: `scan_document_text(...)`.
 
-#### 6. [`backend/main.py`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/main.py)
+#### 6. [`backend/main.py`](./backend/main.py)
 - **Purpose**: Main FastAPI REST API server running on `http://127.0.0.1:8000`.
 - **Key Endpoints**:
   - `GET /api/health` — Service health and model status
@@ -201,64 +201,64 @@ Three dedicated operational views tailored for specific organisational personas:
 
 ### B. Datasets & Data Engineering Files
 
-#### 1. [`backend/data/cil_mines.csv`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/data/cil_mines.csv)
+#### 1. [`backend/data/cil_mines.csv`](./backend/data/cil_mines.csv)
 - **Purpose**: Registry of real Coal India Limited subsidiary collieries (Rajpura, Jharia Deep, Singrauli, Korba West, Talcher, Gevra, Raniganj, Balaghat) with geographic coordinates, production tonnage, and gassiness degrees.
 
-#### 2. [`backend/data/dgms_enhanced_training.csv`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/data/dgms_enhanced_training.csv)
+#### 2. [`backend/data/dgms_enhanced_training.csv`](./backend/data/dgms_enhanced_training.csv)
 - **Purpose**: 3,000 synthesized training rows with 16 engineered features conforming to DGMS inspection records and gas failure modes.
 
-#### 3. [`backend/data/sensor_telemetry_historical.csv`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/data/sensor_telemetry_historical.csv)
+#### 3. [`backend/data/sensor_telemetry_historical.csv`](./backend/data/sensor_telemetry_historical.csv)
 - **Purpose**: 2,500 rows of continuous IoT environmental telemetry records ($CH_4$, $CO$, $O_2$, Air Velocity, Temperature, Humidity, Dust) with anomaly labels.
 
-#### 4. [`backend/data/dgms_circulars_sample.json`](file:///c:/Users/Aasawari%20Bodke/Sih/backend/data/dgms_circulars_sample.json)
+#### 4. [`backend/data/dgms_circulars_sample.json`](./backend/data/dgms_circulars_sample.json)
 - **Purpose**: Authentic DGMS Technical Circulars (e.g. Circular 02/2024 on ETMS continuous tele-monitoring and MoEFCC EC-781) used for OCR testing.
 
 ---
 
 ### C. Frontend Pages & Dashboards
 
-#### 1. [`app/mine-manager/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/page.tsx)
+#### 1. [`app/mine-manager/page.tsx`](./app/mine-manager/page.tsx)
 - **Purpose**: Mine Manager Colliery Command Center.
 - **Key Components**: Top KPI row with sparklines, **AI Predictive Risk Intelligence Banner**, Compliance trend chart, Equipment availability, and direct link to audit high-risk section L-3.
 
-#### 2. [`app/mine-manager/ai-analytics/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/ai-analytics/page.tsx)
+#### 2. [`app/mine-manager/ai-analytics/page.tsx`](./app/mine-manager/ai-analytics/page.tsx)
 - **Purpose**: AI Risk & Predictive Operations Intelligence Studio.
 - **Key Components**: Live model metrics (97.67% accuracy, 18ms latency), 4 One-Click Scenario Simulations, interactive parameter sliders, feature importance bar chart, and live ETMS stream.
 
-#### 3. [`app/mine-manager/mines/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/mines/page.tsx)
+#### 3. [`app/mine-manager/mines/page.tsx`](./app/mine-manager/mines/page.tsx)
 - **Purpose**: Colliery Working Sections Surveillance.
 - **Key Components**: 12 working section cards with individual **"AI Risk Analysis"** buttons triggering deep multi-factor diagnostics.
 
-#### 4. [`app/corporate-admin/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/corporate-admin/page.tsx)
+#### 4. [`app/corporate-admin/page.tsx`](./app/corporate-admin/page.tsx)
 - **Purpose**: Executive CIL Headquarters Command Center.
 - **Key Components**: **National Coalfield AI Risk Surveillance Banner**, pan-subsidiary compliance analytics, risk cluster pie chart, and live incident feed.
 
-#### 5. [`app/inspector/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/inspector/page.tsx)
+#### 5. [`app/inspector/page.tsx`](./app/inspector/page.tsx)
 - **Purpose**: Field Safety Inspector Command Dashboard.
 - **Key Components**: Active shift status, **AI Pre-Shift Risk Check**, daily inspection checklist cards, and quick hazard dispatch.
 
-#### 6. [`app/mine-manager/gis-map/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/gis-map/page.tsx) & [`app/corporate-admin/gis-map/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/corporate-admin/gis-map/page.tsx)
+#### 6. [`app/mine-manager/gis-map/page.tsx`](./app/mine-manager/gis-map/page.tsx) & [`app/corporate-admin/gis-map/page.tsx`](./app/corporate-admin/gis-map/page.tsx)
 - **Purpose**: Interactive GIS Satellite & Geological Mapping.
 
-#### 7. [`app/mine-manager/ocr-digitizer/page.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/mine-manager/ocr-digitizer/page.tsx)
+#### 7. [`app/mine-manager/ocr-digitizer/page.tsx`](./app/mine-manager/ocr-digitizer/page.tsx)
 - **Purpose**: Physical DGMS Document OCR Digitization Studio.
 
 ---
 
 ### D. Shared Components & Client Libraries
 
-#### 1. [`app/components/AiRiskModal.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/components/AiRiskModal.tsx)
+#### 1. [`app/components/AiRiskModal.tsx`](./app/components/AiRiskModal.tsx)
 - **Purpose**: Reusable AI Risk Diagnostic Modal.
 - **Features**: Visual hazard score gauge, 72-hour incident probability meter, 4-way sub-index breakdown (Gas, Ventilation, Strata, Human Exposure), XAI root-cause explanations, DGMS action mandates, and **"Deploy AI Directives to CAPA"** button.
 
-#### 2. [`app/components/GisMineMap.tsx`](file:///c:/Users/Aasawari%20Bodke/Sih/app/components/GisMineMap.tsx)
+#### 2. [`app/components/GisMineMap.tsx`](./app/components/GisMineMap.tsx)
 - **Purpose**: Interactive satellite/geological map component rendering Indian coalfield coordinates, status badges, and telemetry popups.
 
-#### 3. [`lib/api.ts`](file:///c:/Users/Aasawari%20Bodke/Sih/lib/api.ts)
+#### 3. [`lib/api.ts`](./lib/api.ts)
 - **Purpose**: Resilient API client bridging the Next.js frontend with the FastAPI backend.
 - **Key Methods**: `predictSectionRisk`, `detectSensorAnomaly`, `performDeepRiskAnalysis`, `fetchLiveTelemetryStream`, `scanOcrDocument`. Contains comprehensive fallback mocks ensuring 100% frontend availability even if backend services are offline.
 
-#### 4. [`app/globals.css`](file:///c:/Users/Aasawari%20Bodke/Sih/app/globals.css)
+#### 4. [`app/globals.css`](./app/globals.css)
 - **Purpose**: Global styling and design system tokens.
 - **Features**: Glassmorphism classes (`.glass-panel`, `.dark-glass-card`), glowing ring keyframes (`@keyframes pulseGlow`), subtle floating animations, and custom scrollbars.
 
@@ -266,11 +266,11 @@ Three dedicated operational views tailored for specific organisational personas:
 
 ### E. Documentation & Benchmarks
 
-#### 1. [`compare.md`](file:///c:/Users/Aasawari%20Bodke/Sih/compare.md)
+#### 1. [`compare.md`](./compare.md)
 - **Purpose**: Detailed 18-point feature matrix comparing original SIH requirements against delivered implementation (100% completed).
 
-#### 2. [`compare.docx`](file:///c:/Users/Aasawari%20Bodke/Sih/compare.docx)
+#### 2. [`compare.docx`](./compare.docx)
 - **Purpose**: Microsoft Word landscape format of the comprehensive comparison document.
 
-#### 3. [`walkthrough.md`](file:///c:/Users/Aasawari%20Bodke/Sih/walkthrough.md)
+#### 3. [`walkthrough.md`](./walkthrough.md)
 - **Purpose**: System walkthrough and validation report.
